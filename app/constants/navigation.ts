@@ -82,3 +82,8 @@ export const NAV_CATEGORIES = [
   { label: 'monitors', to: '/catalog?category=monitors' },
   { label: 'mousepads', to: '/catalog?category=mousepads' },
 ]
+
+export const SOCIAL_ICONS = [
+  { name: 'Facebook', src: '/icons/socials/facebook.svg', href: '#' },
+  { name: 'Instagram', src: '/icons/socials/instagram.svg', href: '#' },
+]
