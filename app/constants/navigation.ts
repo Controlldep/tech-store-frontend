@@ -74,3 +74,11 @@ export const PAYMENT_ICONS: PaymentIcon[] = [
   { name: 'Discover', src: '/icons/payments/discover.svg' },
   { name: 'American Express', src: '/icons/payments/amex.svg' },
 ]
+
+export const NAV_CATEGORIES = [
+  { label: 'keyboards', to: '/catalog?category=keyboards' },
+  { label: 'mice', to: '/catalog?category=mice' },
+  { label: 'headsets', to: '/catalog?category=headsets' },
+  { label: 'monitors', to: '/catalog?category=monitors' },
+  { label: 'mousepads', to: '/catalog?category=mousepads' },
+]
