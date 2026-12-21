@@ -1,0 +1,10 @@
+minimumReleaseAgeExcludePrune: true
+minimumReleaseAgeExclude:
+  - '@pinia/nuxt@1.0.4'
+  - pinia@4.1.1
+
+trustPolicy: no-downgrade
+shellEmulator: true
+
+allowBuilds:
+  esbuild: true
