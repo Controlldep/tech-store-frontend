@@ -10,7 +10,7 @@
       </h2>
       <div>Be the first to hear about the latest offers.</div>
     </div>
-    <div class="flex items-center justify-center gap-5">
+    <form class="flex items-center justify-center gap-5" @submit.prevent>
       <input
         type="email"
         placeholder="Your Email"
@@ -19,6 +19,6 @@
       <button type="submit" class="rounded-full text-sm bg-blue-600  hover:bg-blue-700 font-medium px-12 py-3.5">
         Subscribe
       </button>
-    </div>
+    </form>
   </div>
 </template>
