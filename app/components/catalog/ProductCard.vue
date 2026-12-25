@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { Product } from '../../types/product'
+import type { Product } from '../../../shared/types/product'
 
 defineProps<{ product: Product }>()
 </script>
@@ -35,13 +35,13 @@ defineProps<{ product: Product }>()
       {{ product.title }}
     </div>
     <div class="text-xl ">
-      {{ product.price.toLocaleString('ru-RU') }} ₽
+      {{ product.price }} ₽
     </div>
     <button
       type="button"
       class="self-center mt-3 py-1.5 px-6 hover:scale-110 transition flex items-center justify-center gap-2 rounded-full border-2 border-blue-600 text-blue-600 text-xs font-semibold hover:bg-blue-600 hover:text-white transition cursor-pointer opacity-0 group-hover:opacity-100"
     >
-      <img src="/icons/navbar/cart.svg" alt="" class="size-4">
+      <img src="/icons/navbar/cart.svg" alt="cart" class="size-4">
       <span>Add To Cart</span>
     </button>
   </div>
