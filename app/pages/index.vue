@@ -10,7 +10,7 @@ await useAsyncData(() => productsStore.getProducts())
     <div v-if="productsStore.products.length === 0" class="text-center text-xl p-4 text-gray-500 font-semibold">
       Товаров нет в продаже
     </div>
-    <div v-else class="grid grid-cols-5 gap-6">
+    <div v-else class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-4 lg:gap-6">
       <ProductCard v-for="product in productsStore.products" :key="product.id" :product="product" />
     </div>
   </div>
