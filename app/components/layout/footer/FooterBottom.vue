@@ -3,7 +3,7 @@ import { PAYMENT_ICONS, SOCIAL_ICONS } from '../../../constants/navigation'
 </script>
 
 <template>
-  <div class="grid grid-cols-3 text-center items-center pt-6 border-t border-gray-800">
+  <div class="grid gap-2 md:grid-cols-3 lg:grid-cols-3 text-center items-center pt-6 border-t border-gray-800">
     <div class="flex justify-center gap-3 items-center">
       <a
         v-for="social in SOCIAL_ICONS"

@@ -3,7 +3,7 @@ import { FOOTER_COLUMNS } from '../../../constants/navigation'
 </script>
 
 <template>
-  <div class="grid grid-cols-5 gap-6 text-sm">
+  <div class="grid items-start md:grid-cols-2 lg:grid-cols-5 gap-8 text-sm">
     <div v-for="col in FOOTER_COLUMNS" :key="col.title" class="flex flex-col gap-2">
       <h2 class="text-gray-400 font-semibold mb-2">
         {{ col.title }}
