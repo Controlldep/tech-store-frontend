@@ -1,12 +1,14 @@
 <script setup lang="ts">
-import { NAV_CATEGORIES } from '../../constants/navigation'
-
 const isMenuOpen = ref(false)
+const productsStore = useProductStore()
+
+useAsyncData('categories', () =>
+  productsStore.getCategories())
 </script>
 
 <template>
   <div class="w-full border-b-4 border-gray-200 bg-white">
-    <div class="max-w-7xl mx-auto px-4 py-2 lg:grid lg:grid-cols-3 text-center flex justify-between items-center">
+    <div class="max-w-7xl mx-auto px-4 py-2 lg:grid lg:grid-cols-[auto_1fr_auto] text-center flex justify-between items-center">
       <div class="flex items-center gap-3">
         <button
           type="button"
@@ -20,14 +22,14 @@ const isMenuOpen = ref(false)
         </NuxtLink>
       </div>
 
-      <nav aria-label="Основная навигация" class="hidden lg:flex justify-between text-black gap-3 font-medium text-xl capitalize">
+      <nav aria-label="Основная навигация" class="hidden lg:flex items-center justify-center text-black gap-6 xl:gap-8 font-medium text-base xl:text-lg whitespace-nowrap capitalize">
         <NuxtLink
-          v-for="link in NAV_CATEGORIES"
-          :key="link.label"
-          :to="link.to"
+          v-for="item in productsStore.categories"
+          :key="item.slug"
+          :to="`/products?category=${item.slug}`"
           class="hover:text-gray-600 transition cursor-pointer hover:underline"
         >
-          {{ link.label }}
+          {{ item.name }}
         </NuxtLink>
       </nav>
 
@@ -64,13 +66,13 @@ const isMenuOpen = ref(false)
 
         <nav aria-label="Мобильная навигация" class="mt-6 flex flex-col text-left">
           <NuxtLink
-            v-for="link in NAV_CATEGORIES"
-            :key="link.label"
-            :to="link.to"
+            v-for="item in productsStore.categories"
+            :key="item.slug"
+            :to="`/products?category=${item.slug}`"
             class="py-3.5 text-lg font-medium capitalize border-b border-gray-100 hover:text-blue-600 transition"
             @click="isMenuOpen = false"
           >
-            {{ link.label }}
+            {{ item.name }}
           </NuxtLink>
         </nav>
       </div>
